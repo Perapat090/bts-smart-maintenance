@@ -10,6 +10,7 @@ import Link from "next/link"
 import PointMachineY1Form from "./forms/PointMachineY1Form"
 import MoxaM3Form from "./forms/MoxaM3Form"
 import EmpM2Form from "./forms/EmpM2Form"
+import PmPdfDownloadButton from "./PmPdfDownloadButton"
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type ReportData = any
@@ -107,6 +108,7 @@ export default function PmReportDetail({ report }: { report: ReportData }) {
                             report.status === "SUBMITTED" ? "📤 ส่งแล้ว" :
                                 report.status === "APPROVED" ? "✅ อนุมัติ" : "🔄 ส่งกลับ"}
                     </span>
+                    <PmPdfDownloadButton report={report} />
 
                     {!isReadOnly && (
                         <>

@@ -34,7 +34,7 @@ export default async function MainLayout({
                                     </svg>
                                 </div>
                                 <span className="text-lg font-bold text-gray-900 hidden sm:block">
-                                    BTS Smart<span className="text-blue-600"> Maintenance</span>
+                                    Signalling<span className="text-blue-600"> Maintenance</span>
                                 </span>
                             </Link>
 

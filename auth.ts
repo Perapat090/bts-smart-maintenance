@@ -6,6 +6,7 @@ import CredentialsProvider from "next-auth/providers/credentials"
 import bcrypt from "bcryptjs"
 import { loginSchema } from "@/lib/validations/authSchema"
 import GithubProvider from "next-auth/providers/github"
+//import { to } from './../first-nextjs-app/.next/dev/static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_c8c997ce._';
 
 export const authOptions: NextAuthOptions = {
   adapter: PrismaAdapter(prisma),  // ← เพิ่ม Adapter
@@ -53,6 +54,7 @@ export const authOptions: NextAuthOptions = {
       // เพิ่ม role ลงใน JWT Token
       if (user) {
         token.role = (user as { role?: string }).role
+        token.id = (user as { id: string }).id
       }
       return token
     },
@@ -60,6 +62,7 @@ export const authOptions: NextAuthOptions = {
       // เพิ่ม role ลงใน Session
       if (session.user) {
         (session.user as { role?: string }).role = token.role as string
+        (session.user as { id: string }).id = token.id as string
       }
       return session
     },

@@ -62,10 +62,7 @@ export default async function AuthLayout({
                         &ldquo;Smart Maintenance has revolutionized how we handle our machine learning
                         pipelines. The scalability is unmatched.&rdquo;
                     </blockquote>
-                    <div>
-                        <p className="font-semibold text-lg">Natthawut Srisuwan</p>
-                        <p className="text-gray-300 text-sm">Student at BTS</p>
-                    </div>
+
 
                     <div className="flex gap-2 mt-6">
                         <span className="w-2 h-2 rounded-full bg-white/50" />

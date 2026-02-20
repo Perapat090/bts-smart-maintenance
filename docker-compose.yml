@@ -35,6 +35,7 @@ services:
       GITHUB_SECRET: a38278ef836521d2c530d52e4b20ef5e1f498b5d
       AUTH_SECRET: wJ+4HrrnMbYUtZ6rHnbHRU++rXSKrfEnWxxShNOtIqE=
       NODE_ENV: production
+      ALLOW_REGISTRATION: "true"
     depends_on:
       db:
         condition: service_healthy

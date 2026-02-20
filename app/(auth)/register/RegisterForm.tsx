@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation"
 import { registerUser } from "@/app/actions/registerAction"
 import Link from "next/link"
 
+
+
 export default function RegisterForm() {
     const router = useRouter()
     const [error, setError] = useState("")
